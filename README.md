@@ -1,0 +1,1 @@
+There are two version of this linear regression, the first one split the dataset into three part one for training, validation and testing, which follows the split 80/10/10. The second version split the dataset into the training and the validation only as 70/30 format
